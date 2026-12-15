@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B1219"><title>CORE · Infrastructure Control</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/app.css"><script src="/app.js" defer></script></head>
+<body><main>
+<header><div class="brand"><img src="/icon.svg" alt="" width="48" height="48"><div><h1>CORE</h1><p class="eyebrow">INFRASTRUCTURE CONTROL</p></div></div><div class="connection"><span id="connection" role="status" class="status pending">CONNECTING</span><small id="version">v0.0.1 · STAGING</small></div></header>
+<section class="host panel"><div><p class="eyebrow">PRIMARY HOST</p><h2 id="hostname">Connecting…</h2><p id="hostinfo" class="muted">Awaiting authenticated telemetry</p></div><div><p class="eyebrow">UPTIME</p><strong id="uptime">—</strong></div></section>
+<div class="sectionhead"><h2>System telemetry</h2><small id="sampled">No sample yet</small></div>
+<div class="metrics">
+<section class="panel metric"><h3>PROCESSOR</h3><div class="value" id="cpu">—</div><progress id="cpu-bar" max="100" aria-label="CPU utilization" hidden></progress><p id="cpu-detail">Awaiting sample</p></section>
+<section class="panel metric"><h3>MEMORY</h3><div class="value" id="ram">—</div><progress id="ram-bar" max="100" aria-label="Memory utilization" hidden></progress><p id="ram-detail">Awaiting sample</p></section>
+<section class="panel metric"><h3>STORAGE / ROOT</h3><div class="value" id="disk">—</div><progress id="disk-bar" max="100" aria-label="Storage utilization" hidden></progress><p id="disk-detail">Awaiting sample</p></section>
+<section class="panel metric"><h3>CPU THERMAL</h3><div class="value" id="temp">—</div><p id="temp-detail">Awaiting sample</p></section>
+</div>
+<div class="details">
+<section class="panel"><h2>Power &amp; swap</h2><dl><dt>AC supply</dt><dd id="ac">—</dd><dt>Battery</dt><dd id="battery">—</dd><dt>Swap</dt><dd id="swap">—</dd></dl></section>
+<section class="panel"><h2>Network interfaces</h2><ul id="network"><li>Awaiting sample</li></ul></section>
+</div>
+<section class="panel"><div class="sectionhead"><h2>Infrastructure services</h2><small>Read-only</small></div><dl><dt>CORE API</dt><dd id="api">Unverified</dd><dt>Application registry</dt><dd>Planned · v0.0.2</dd><dt>Incident history</dt><dd>Not implemented</dd><dt>Backups</dt><dd>Not implemented</dd></dl><p class="muted">FORGE and RESERVE remain independent. No application migration has been performed.</p></section>
+<footer><span>CORE · GLACIER</span><button id="refresh" type="button">Refresh now</button><span>PRIVATE STAGING</span></footer>
+</main></body></html>
